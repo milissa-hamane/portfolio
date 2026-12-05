@@ -213,7 +213,7 @@
       groups[cat].forEach(function (s) {
         // un mot à la place d'un pourcentage
         var lvl = parseInt(s.niveau, 10) || 0;
-        var mot = lvl >= 70 ? "À l'aise" : lvl >= 55 ? 'En pratique' : 'En apprentissage';
+        var mot = lvl >= 60 ? "À l'aise" : lvl >= 45 ? 'En pratique' : 'En apprentissage';
         card.appendChild(el('div', { class: 'skill' }, [
           el('div', { class: 'skill-head' }, [el('span', { text: s.nom }), el('span', { class: 'skill-word', text: mot })])
         ]));
