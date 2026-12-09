@@ -306,6 +306,24 @@ body::before { /* grille cyber discrète */
 .cert h3 { margin: 6px 0 0; }
 .cert p { margin: 0; color: var(--muted); font-size: .9rem; }
 
+/* ---------- 10 bis. Veille technologique ---------- */
+.veille-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 36px; }
+.veille-intro .label, .veille-synthese .label { display: block; font-size: .8rem; font-weight: 600; margin-bottom: 6px; }
+.veille-intro p { color: var(--muted); margin: 0 0 12px; }
+.veille-tools > li { padding: 8px 0; border-bottom: 1px dashed var(--border); font-size: .95rem; }
+.veille-tools > li:last-child { border-bottom: 0; }
+.veille-tools b { color: var(--accent); }
+.veille-tools .chips { margin-top: 8px; }
+.veille-tools .chips li { font-size: .82rem; }
+.veille-grid { margin-bottom: 24px; }
+.veille-card .project-id { font-size: .78rem; }
+.veille-card p { flex: none; }
+.veille-card .veille-retiens { color: var(--text); font-size: .92rem; border-left: 2px solid var(--accent); padding-left: 12px; flex: 1; }
+.veille-card .veille-retiens b { color: var(--accent); }
+.veille-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+.veille-links .btn { padding: .55em 1em; font-size: .85rem; }
+.veille-synthese p { color: var(--muted); margin: 0; }
+
 /* ---------- 11. Contact ---------- */
 .contact { display: grid; grid-template-columns: 1fr 1.2fr; gap: 20px; }
 .coords { margin-bottom: 22px; }
@@ -391,7 +409,7 @@ body::before { /* grille cyber discrète */
   .menu .menu-cv { margin: 8px 0 0; text-align: center; }
   .site-header { background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(12px); }
   .hero { grid-template-columns: 1fr; min-height: auto; padding-top: calc(var(--header-h) + 40px); }
-  .about, .exams, .timeline-cols, .contact, .lang-interests { grid-template-columns: 1fr; }
+  .about, .exams, .timeline-cols, .contact, .lang-interests, .veille-intro { grid-template-columns: 1fr; }
 }
 @media (max-width: 480px) {
   .projects-grid { grid-template-columns: 1fr; }

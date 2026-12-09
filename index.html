@@ -63,6 +63,7 @@
         <li><a href="#epreuves">E5 / E6</a></li>
         <li><a href="#parcours">Parcours</a></li>
         <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#veille">Veille</a></li>
         <li><a href="#contact">Contact</a></li>
         <li><a class="menu-cv" href="docs/cv-milissa-hamane.pdf" target="_blank" rel="noopener">CV</a></li>
       </ul>
@@ -145,9 +146,92 @@
       <div class="certs" id="certs"></div>
     </section>
 
+    <!-- ===== VEILLE TECHNOLOGIQUE : ZERO TRUST ===== -->
+    <section class="section container" id="veille">
+      <h2 class="section-title reveal"><span class="mono accent">07.</span> Veille technologique</h2>
+
+      <div class="veille-intro">
+        <div class="panel reveal">
+          <span class="label mono accent">Mon sujet</span>
+          <h3>Le Zero Trust : « ne jamais faire confiance, toujours vérifier »</h3>
+          <p>Dans le modèle Zero Trust, aucun utilisateur, aucun appareil et aucune application n'a confiance par défaut, même à l'intérieur du réseau. Chaque accès est vérifié : identité, appareil, droits limités au strict nécessaire (moindre privilège) et réseau découpé en zones (segmentation).</p>
+          <p>J'ai choisi ce sujet parce qu'il touche directement au métier d'administratrice systèmes et réseaux : pare-feu, VPN, authentification (MFA), Active Directory et VLAN.</p>
+        </div>
+        <div class="panel reveal">
+          <span class="label mono accent">Ma méthode</span>
+          <h3>Mes outils de veille</h3>
+          <ul class="veille-tools">
+            <li><b>Google Alertes</b> · « Zero Trust », « ZTNA », « faille VPN », « rançongiciel PME »</li>
+            <li><b>Feedly</b> · sources classées par dossier :
+              <ul class="chips">
+                <li>Institutionnel : CERT-FR</li>
+                <li>Presse : IT-Connect, LeMagIT, Le Monde Informatique, UnderNews</li>
+              </ul>
+            </li>
+            <li><b>Rythme</b> · lecture chaque semaine, 1 à 2 articles retenus, puis une fiche de veille</li>
+            <li><b>Tri des sources</b> · je préfère la presse spécialisée et les organismes officiels (ANSSI, CERT-FR) aux pages publicitaires des éditeurs</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="col-title reveal">Mes fiches de veille</h3>
+      <div class="projects-grid veille-grid">
+        <article class="project veille-card reveal">
+          <div class="project-top">
+            <span class="project-id">Fiche 03 · 08/12/2026</span>
+            <div class="badges"><span class="badge badge-E5">Business Times</span></div>
+          </div>
+          <h3>Cybercriminalité 2027 : le Zero Trust appliqué aux agents IA</h3>
+          <p>Selon Bitdefender, les entreprises vont traiter chaque agent IA comme une identité à part, avec seulement les droits dont il a besoin. La prévention (supprimer les accès inutiles) devient prioritaire.</p>
+          <p class="veille-retiens"><b>Ce que j'en retiens :</b> le Zero Trust ne concerne plus seulement les utilisateurs et les appareils, mais aussi les IA. Le moindre privilège s'applique à tout.</p>
+          <ul class="tags"><li>Zero Trust</li><li>IA</li><li>Moindre privilège</li></ul>
+          <div class="veille-links">
+            <a class="btn btn-ghost" href="https://business-times.fr/cybercriminalite-2027-predictions-bitdefender-ia/" target="_blank" rel="noopener">Lire l'article</a>
+            <a class="btn btn-ghost" href="docs/veille/fiche-veille-03.docx" download>Ma fiche (Word)</a>
+          </div>
+        </article>
+
+        <article class="project veille-card reveal">
+          <div class="project-top">
+            <span class="project-id">Fiche 02 · 19/11/2026</span>
+            <div class="badges"><span class="badge badge-E5">Numerama</span></div>
+          </div>
+          <h3>Deux failles critiques dans le serveur web NGINX</h3>
+          <p>Deux failles permettaient de prendre le contrôle d'un serveur NGINX à distance, sans mot de passe, si HTTP/2 était activé. L'une existait depuis 2015 et a été trouvée par une IA.</p>
+          <p class="veille-retiens"><b>Ce que j'en retiens :</b> un seul serveur piraté ne doit pas donner accès à tout le réseau. C'est le rôle de la segmentation dans le Zero Trust.</p>
+          <ul class="tags"><li>NGINX</li><li>Serveur web</li><li>Segmentation</li></ul>
+          <div class="veille-links">
+            <a class="btn btn-ghost" href="https://www.numerama.com/cyberguerre/2378467-critiques-et-cachees-depuis-11-ans-lia-deterre-deux-failles-dans-nginx-le-serveur-de-225-millions-de-sites.html" target="_blank" rel="noopener">Lire l'article</a>
+            <a class="btn btn-ghost" href="docs/veille/fiche-veille-02.docx" download>Ma fiche (Word)</a>
+          </div>
+        </article>
+
+        <article class="project veille-card reveal">
+          <div class="project-top">
+            <span class="project-id">Fiche 01 · 04/12/2026</span>
+            <div class="badges"><span class="badge badge-E5">IT-Connect</span></div>
+          </div>
+          <h3>CVE-2026-139281 : une faille de 21 ans contourne le pare-feu Linux</h3>
+          <p>Avec des paquets IPv6 fragmentés, un attaquant pouvait passer à travers le pare-feu Netfilter (iptables, nftables, UFW). Solution : mettre à jour le noyau ou désactiver IPv6 s'il n'est pas utilisé.</p>
+          <p class="veille-retiens"><b>Ce que j'en retiens :</b> on ne peut pas faire confiance à 100 % au pare-feu. La sécurité ne doit pas reposer seulement sur le périmètre.</p>
+          <ul class="tags"><li>Pare-feu</li><li>Linux</li><li>IPv6</li></ul>
+          <div class="veille-links">
+            <a class="btn btn-ghost" href="https://www.it-connect.fr/cve-2026-139281-faille-noyau-linux-netfilter-ipv6/" target="_blank" rel="noopener">Lire l'article</a>
+            <a class="btn btn-ghost" href="docs/veille/fiche-veille-01.docx" download>Ma fiche (Word)</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="panel veille-synthese reveal">
+        <span class="label mono accent">Synthèse</span>
+        <h3>Ce que ma veille m'a appris</h3>
+        <p>Mes trois fiches montrent la même idée : une seule protection peut toujours échouer, que ce soit le pare-feu (fiche 1), un serveur exposé sur Internet (fiche 2) ou une IA dans l'entreprise (fiche 3). Le Zero Trust répond à ce problème avec plusieurs couches de sécurité : vérifier chaque accès, donner le moins de droits possible et découper le réseau. Pour une administratrice réseau, cela veut aussi dire mettre à jour rapidement ses serveurs et désactiver les services inutiles.</p>
+      </div>
+    </section>
+
     <!-- ===== CONTACT / COORDONNÉES ===== -->
     <section class="section container" id="contact">
-      <h2 class="section-title reveal"><span class="mono accent">07.</span> Contact</h2>
+      <h2 class="section-title reveal"><span class="mono accent">08.</span> Contact</h2>
       <div class="contact">
         <div class="panel reveal">
           <h3>Mes coordonnées</h3>
