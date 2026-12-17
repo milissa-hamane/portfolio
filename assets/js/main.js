@@ -280,7 +280,8 @@
     var links = el('div', { class: 'links' });
     var doc = safeUrl(p.lien_doc), demo = safeUrl(p.lien_demo);
     if (doc) links.appendChild(el('a', { class: 'btn btn-primary', href: doc, target: '_blank', rel: 'noopener', text: 'Documentation' }));
-    if (demo) links.appendChild(el('a', { class: 'btn btn-ghost', href: demo, target: '_blank', rel: 'noopener', text: 'Démo / lien' }));
+    // un lien vers un fichier "presentation" s'affiche comme le bouton « Présentation »
+    if (demo) links.appendChild(el('a', { class: 'btn btn-ghost', href: demo, target: '_blank', rel: 'noopener', text: /presentation/i.test(demo) ? 'Présentation' : 'Démo / lien' }));
     if (links.children.length) c.appendChild(links);
     if (typeof modal.showModal === 'function') modal.showModal(); else modal.setAttribute('open', '');
   }

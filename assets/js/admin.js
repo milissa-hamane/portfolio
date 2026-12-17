@@ -28,7 +28,7 @@
       { k: 'description', l: 'Description complète (fenêtre détail)', t: 'textarea', wide: true },
       { k: 'technologies', l: 'Technologies', t: 'csv', wide: true, help: 'Séparées par des virgules' },
       { k: 'realisations', l: 'Réalisations', t: 'lines', wide: true, help: 'Une par ligne' },
-      { k: 'lien_doc', l: 'Lien documentation', help: 'ex. docs/documentation-glpi.pdf' }, { k: 'lien_demo', l: 'Lien démo / GitHub' }
+      { k: 'lien_doc', l: 'Lien documentation', help: 'ex. docs/documentation-glpi.pdf' }, { k: 'lien_demo', l: 'Lien démo / GitHub / présentation', help: 'ex. docs/presentation-active-directory-gpo.pdf (bouton « Présentation »)' }
     ] },
     epreuves: { label: 'Épreuves E5 / E6', type: 'array', title: 'code', fields: [
       { k: 'code', l: 'Code', t: 'select', o: ['E5', 'E6'] }, { k: 'titre', l: 'Intitulé' },
