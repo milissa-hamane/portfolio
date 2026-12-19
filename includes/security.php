@@ -176,7 +176,7 @@ function clean_url(string $u): string
     $u = trim($u);
     if ($u === '') return '';
     if (preg_match('#^(https?://|mailto:)[^\s<>"\']+$#i', $u)) return $u;
-    if (preg_match('#^[A-Za-z0-9_\-./\#?=&%]+$#', $u) && !str_starts_with($u, '//')) return $u; // lien relatif
+    if (preg_match('#^[A-Za-z0-9_\-./\#?=&%]+$#', $u) && strncmp($u, '//', 2) !== 0) return $u; // lien relatif (compatible PHP 7.4 et 8)
     return '';
 }
 
